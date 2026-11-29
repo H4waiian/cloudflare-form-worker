@@ -1,0 +1,16 @@
+# Example configuration. Secrets are NOT stored here:
+#   npx wrangler secret put BREVO_API_KEY
+#   npx wrangler secret put TURNSTILE_SECRET_KEY   (optional)
+name = "cloudflare-form-worker"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[assets]
+directory = "./example"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[vars]
+MAIL_TO = "you@example.com"
+MAIL_FROM = "form@example.com"
+# TURNSTILE_SITE_KEY = ""

@@ -1,0 +1,20 @@
+{
+  "name": "cloudflare-form-worker",
+  "version": "0.1.0",
+  "description": "A small Cloudflare Worker that validates HTML form submissions, filters spam and sends them as email via Brevo.",
+  "type": "module",
+  "main": "src/handler.js",
+  "exports": {
+    ".": "./src/handler.js"
+  },
+  "files": ["src/handler.js"],
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["cloudflare", "workers", "form", "contact-form", "brevo", "turnstile", "spam"],
+  "license": "MIT",
+  "engines": {"node": ">=20"},
+  "repository": {"type": "git", "url": "https://github.com/H4waiian/cloudflare-form-worker.git"}
+}
