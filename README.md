@@ -126,4 +126,4 @@ reusable project. Issues and pull requests are welcome.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © H4waiian
